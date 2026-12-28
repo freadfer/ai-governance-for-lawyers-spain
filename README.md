@@ -13,7 +13,8 @@ La idea de fondo es sencilla. La IA ya puede buscar, resumir, clasificar notific
 3. [Datos sensibles y secreto profesional](docs/datos-sensibles.md)
 4. [Responsabilidad humana y verificación](docs/responsabilidad-humana.md)
 5. [Evaluación de proveedores de IA](docs/evaluacion-proveedores.md)
-6. [Fuentes oficiales](docs/fuentes.md)
+6. [Mapa de fuentes en España](docs/mapa-fuentes-espana.md)
+7. [Fuentes oficiales](docs/fuentes.md)
 
 ## Plantillas
 
