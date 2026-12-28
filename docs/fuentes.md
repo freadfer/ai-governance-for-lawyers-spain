@@ -1,6 +1,6 @@
 # Fuentes oficiales para seguir
 
-Consulta siempre la versión vigente y el texto oficial. Esta lista es un punto de partida, no una recopilación exhaustiva.
+Consulta siempre la versión vigente y el texto oficial. Esta lista es un punto de partida, no una recopilación exhaustiva. Para saber qué fuente manda en cada decisión, consulta el [mapa de fuentes en España](mapa-fuentes-espana.md).
 
 - Reglamento (UE) 2024/1689, Reglamento de Inteligencia Artificial: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa
 - Síntesis del Reglamento de IA en EUR-Lex: https://eur-lex.europa.eu/legal-content/ES/LSU/?uri=OJ:L_202401689
