@@ -42,4 +42,4 @@ Se aceptan mejoras, ejemplos ficticios y referencias oficiales. Nunca subas dato
 
 ## Licencia
 
-MIT para reutilizar el material con atribución. Consulta [LICENSE](LICENSE).
+Apache-2.0 para reutilizar el material con atribución. Consulta [LICENSE](LICENSE).
