@@ -36,6 +36,13 @@ No evalúes solo calidad de redacción y precio. Para trabajo jurídico, la preg
 - ¿Registra versiones y cambios?
 - ¿Cómo se evalúan errores, sesgos y alucinaciones?
 
+## Señales de alarma
+
+- No enseñan el contrato de encargado hasta después de contratar.
+- Dicen «cumplimos el RGPD» sin concretar conservación, ubicación ni subencargados.
+- La respuesta sobre entrenamiento cambia según el plan o el canal de soporte.
+- No puedes exportar ni borrar tus datos sin pedirlo a una persona.
+
 ## Decisión por niveles
 
 Aprueba herramientas por nivel de información, no en abstracto. Una herramienta puede ser válida para preguntas públicas y no para expedientes. Deja la decisión por escrito, con responsable y fecha de revisión.
