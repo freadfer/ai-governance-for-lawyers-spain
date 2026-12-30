@@ -6,15 +6,25 @@ La idea de fondo es sencilla. La IA ya puede buscar, resumir, clasificar notific
 
 > Material divulgativo y de trabajo. No es asesoramiento jurídico ni sustituye el análisis del caso, la normativa vigente ni las normas deontológicas aplicables.
 
-## Empieza aquí
+Última revisión: 30 de diciembre de 2026.
 
-1. [Checklist de uso seguro](docs/checklist.md)
-2. [Notificaciones judiciales y certificado digital](docs/notificaciones-judiciales.md)
-3. [Datos sensibles y secreto profesional](docs/datos-sensibles.md)
-4. [Responsabilidad humana y verificación](docs/responsabilidad-humana.md)
-5. [Evaluación de proveedores de IA](docs/evaluacion-proveedores.md)
-6. [Mapa de fuentes en España](docs/mapa-fuentes-espana.md)
-7. [Fuentes oficiales](docs/fuentes.md)
+## Si solo tienes diez minutos
+
+1. Lee la [checklist de uso seguro](docs/checklist.md).
+2. Copia la plantilla de [revisión humana antes de firmar](templates/revision-humana.md) y úsala en tu próximo escrito.
+3. Comprueba en el [calendario del Reglamento de IA](docs/reglamento-ia.md) si tu política interna tiene fechas antiguas: cambiaron en julio de 2026.
+
+## Guía
+
+| Documento | Para qué |
+|---|---|
+| [Checklist](docs/checklist.md) | Antes de usar, introducir datos, revisar y firmar |
+| [Notificaciones y certificado digital](docs/notificaciones-judiciales.md) | Automatizar avisos sin perder el control del plazo |
+| [Datos sensibles y secreto profesional](docs/datos-sensibles.md) | Decidir qué información puede entrar en una herramienta |
+| [Responsabilidad humana](docs/responsabilidad-humana.md) | Verificar, y qué dice la Circular 3/2026 |
+| [Reglamento de IA](docs/reglamento-ia.md) | Qué afecta a un despacho y desde cuándo |
+| [Evaluación de proveedores](docs/evaluacion-proveedores.md) | Preguntas antes de contratar |
+| [Mapa de fuentes](docs/mapa-fuentes-espana.md) y [enlaces oficiales](docs/fuentes.md) | Saber qué obliga y qué orienta |
 
 ## Plantillas
 
@@ -22,6 +32,8 @@ La idea de fondo es sencilla. La IA ya puede buscar, resumir, clasificar notific
 - [Evaluación de riesgo previa](templates/evaluacion-riesgo.md)
 - [Revisión humana antes de firmar](templates/revision-humana.md)
 - [Registro de incidente](templates/incidente.md)
+
+Mira cómo encajan en un [caso hipotético](examples/caso-hipotetico.md).
 
 ## Principios
 
@@ -31,6 +43,12 @@ La idea de fondo es sencilla. La IA ya puede buscar, resumir, clasificar notific
 - **El certificado digital y sus claves no se comparten con sistemas ni personas no autorizadas.**
 - **Si no puedes explicar cómo llegaste a una conclusión, no estás listo para presentarla.**
 - **La trazabilidad protege al cliente y también al profesional.**
+
+## Relacionado
+
+- [Skills para abogados](https://github.com/freadfer/skills-abogados-espana): estas reglas, listas para usar con una IA.
+- [BOE Answer Checker](https://github.com/freadfer/boe-answer-checker): contrasta una respuesta con el texto del BOE.
+- [Plazos procesales](https://github.com/freadfer/plazos-procesales-espana): calcula vencimientos.
 
 ## English summary
 
