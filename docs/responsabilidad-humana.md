@@ -13,6 +13,17 @@ Quien firma debe poder responder a estas preguntas sin mirar el chat:
 - ¿Qué puede salir mal y qué alternativa descarté?
 - ¿Qué información del cliente utilicé y con qué garantías?
 
+## Qué dice la Abogacía Española
+
+La [Circular interpretativa 3/2026](https://www.abogacia.es/wp-content/uploads/2026/04/CIRCULAR-INTERPRETATIVA-DEL-CODIGO-DEONTOLOGICO-3-2026.pdf), aprobada el 20 de marzo de 2026, trata los escritos con errores de una IA que nadie verificó:
+
+- Quien firma asume por completo el contenido, lo haya redactado quien lo haya redactado.
+- Presentar citas falsas o sin comprobar puede ser infracción grave (art. 125 u del Estatuto General) y, en ciertos casos, muy grave (art. 124 g).
+- La infracción se produce al presentar el escrito. Rectificar a tiempo puede evitarla.
+- Recomienda, sin carácter vinculante, conocer la herramienta, leer con espíritu crítico, contrastar con fuentes fiables, usarla solo en materias que se dominan y documentar el uso internamente.
+
+La circular no trata el secreto profesional, la información al cliente ni los honorarios. Para eso, consulta [datos sensibles](datos-sensibles.md) y las normas deontológicas.
+
 ## Verificación de fuentes
 
 1. Abre la fuente oficial o la base jurídica fiable.
