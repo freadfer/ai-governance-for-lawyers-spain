@@ -1,4 +1,4 @@
-# Gobernanza de IA para abogados en España
+# AI Governance for Lawyers in Spain
 
 Guía práctica y abierta para usar inteligencia artificial en el ejercicio de la abogacía en España sin perder de vista lo esencial: **secreto profesional, datos sensibles, verificación humana y responsabilidad del abogado que firma**.
 
@@ -43,6 +43,11 @@ Mira cómo encajan en un [caso hipotético](examples/caso-hipotetico.md).
 - **El certificado digital y sus claves no se comparten con sistemas ni personas no autorizadas.**
 - **Si no puedes explicar cómo llegaste a una conclusión, no estás listo para presentarla.**
 - **La trazabilidad protege al cliente y también al profesional.**
+
+
+## Contribuir / Contributing
+
+**Good first issues:** busca la etiqueta `good first issue` para tareas acotadas de documentación o ejemplos. Titular en inglés y detalle en español. No compartas datos reales ni información confidencial; usa solo ejemplos sintéticos o anonimizados.
 
 ## Relacionado
 
